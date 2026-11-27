@@ -1,0 +1,17 @@
+# Core dependencies for materials screening web app
+streamlit>=1.30.0
+pymatgen>=2024.2.20
+mp-api>=0.35.0
+numpy>=1.26.0
+pandas>=2.1.0
+
+# Optional: for ML relaxation (not needed for basic rule screening)
+# mace-torch>=0.3.0
+# chgnet>=0.1.0
+# torch>=2.1.0
+
+# Optional: for full prototype notebook
+# ase>=3.23.0
+# phonopy>=2.23.0
+# plotly>=5.18.0
+# tqdm>=4.66.0
